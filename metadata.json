@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Code Studio",
+  "description": "A high-performance AI code generation interface powered by Gemini 3, designed for developers who want a mobile-optimized coding companion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
