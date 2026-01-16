@@ -7,6 +7,7 @@ export interface Message {
   content: string;
   timestamp: Date;
   isThinking?: boolean;
+  suggestions?: string[]; // Interactive options for the user
 }
 
 export interface AppFile {
